@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Brand kit — LuxVault</title>
+  <meta name="description" content="Charte graphique LuxVault : logo, couleurs, typographie, ton et applications.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="assets/css/styles.css?v=5">
+  <style>
+    .kit section { padding-block: clamp(3.5rem, 8vw, 6rem); border-top: 1px solid var(--filet); }
+    .kit .chap { display: grid; grid-template-columns: 4rem 1fr; gap: 1rem; margin-bottom: 2.5rem; }
+    .kit .chap b { font-size: .75rem; letter-spacing: .2em; color: var(--or); padding-top: .9rem; }
+    @media (max-width: 620px) { .kit .chap { grid-template-columns: 1fr; gap: .25rem; } .kit .chap b { padding: 0; } }
+    .sommaire { display: flex; flex-wrap: wrap; gap: .5rem; }
+    .sommaire a { font-size: .8125rem; padding: .4rem .9rem; border: 1px solid var(--filet); border-radius: 999px; color: #d2d2d7; }
+    .sommaire a:hover { border-color: var(--filet-or); color: var(--or-clair); }
+
+    .planche { border-radius: var(--rayon); border: 1px solid var(--filet); overflow: hidden; display: grid; place-items: center; min-height: 15rem; padding: 1.5rem; position: relative; background: #000; }
+    .planche img { mix-blend-mode: screen; max-height: 16rem; width: auto; }
+    .planche figcaption, .legende { position: absolute; left: 1rem; bottom: .8rem; font-size: .6875rem; letter-spacing: .14em; text-transform: uppercase; color: var(--texte-3); }
+    figure { margin: 0; }
+    .zone { outline: 1px dashed var(--filet-or); outline-offset: 1.5rem; }
+    .mot { font-weight: 700; letter-spacing: .08em; font-size: clamp(2rem, 6vw, 3.25rem); }
+    .interdits .planche { min-height: 10rem; }
+    .interdits .mot { font-size: 1.75rem; }
+    .non { position: absolute; top: .8rem; right: .8rem; width: 1.5rem; height: 1.5rem; border-radius: 50%; background: #c0392b; color: #fff; display: grid; place-items: center; font-size: .875rem; font-weight: 700; }
+
+    .nuances { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+    @media (max-width: 900px) { .nuances { grid-template-columns: 1fr 1fr; } }
+    .nuance { border-radius: var(--rayon-s); border: 1px solid var(--filet); overflow: hidden; background: var(--graphite); cursor: pointer; padding: 0; font: inherit; color: inherit; text-align: left; transition: transform 120ms ease-out; }
+    .nuance:active { transform: scale(.97); }
+    .nuance i { display: block; height: 6.5rem; border-bottom: 1px solid var(--filet); }
+    .nuance div { padding: .85rem 1rem 1rem; display: grid; gap: .15rem; }
+    .nuance strong { font-size: .9375rem; }
+    .nuance code { font: 500 .8125rem ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: var(--texte-2); }
+    .nuance small { font-size: .75rem; color: var(--texte-3); }
+    .ratio { height: .6rem; border-radius: 999px; overflow: hidden; display: flex; margin-top: 1.5rem; }
+
+    .specimen { display: grid; gap: 1.75rem; }
+    .specimen > div { display: grid; grid-template-columns: 11rem 1fr; gap: 1.5rem; align-items: baseline; padding-bottom: 1.75rem; border-bottom: 1px solid var(--filet); }
+    .specimen small { color: var(--texte-3); font-size: .8125rem; line-height: 1.5; }
+    @media (max-width: 700px) { .specimen > div { grid-template-columns: 1fr; gap: .5rem; } }
+
+    .voix td, .voix th { text-align: left; padding: .9rem 1rem .9rem 0; border-bottom: 1px solid var(--filet); vertical-align: top; font-size: .9375rem; }
+    .voix { width: 100%; border-collapse: collapse; }
+    .voix th { font-size: .6875rem; letter-spacing: .16em; text-transform: uppercase; color: var(--texte-3); font-weight: 600; }
+    .voix td:last-child { color: var(--texte-3); text-decoration: line-through; text-decoration-color: rgba(255,255,255,.2); }
+
+    .applis { display: grid; grid-template-columns: 1fr .5625fr .7071fr; gap: 1.25rem; align-items: end; }
+    @media (max-width: 800px) { .applis { grid-template-columns: 1fr 1fr; } .applis > :first-child { grid-column: 1 / -1; } }
+    .visuel { position: relative; border-radius: 1rem; overflow: hidden; border: 1px solid var(--filet); background: radial-gradient(90% 60% at 50% 0%, rgba(212,169,74,.22), transparent 70%), #050505; display: grid; align-content: space-between; padding: 8%; container-type: inline-size; }
+    .visuel.carre { aspect-ratio: 1; } .visuel.story { aspect-ratio: 9 / 16; } .visuel.affiche { aspect-ratio: 1 / 1.414; }
+    .visuel .m { font-weight: 700; letter-spacing: .08em; font-size: 5cqw; }
+    .visuel .d { font-weight: 700; letter-spacing: -.05em; line-height: .9; font-size: 30cqw; }
+    .visuel .t { font-weight: 700; letter-spacing: -.03em; line-height: 1.05; font-size: 8.5cqw; }
+    .visuel .p { font-size: 3.4cqw; letter-spacing: .2em; text-transform: uppercase; color: var(--platine); }
+    .visuel .f { font-size: 3cqw; color: var(--texte-2); border-top: 1px solid var(--filet-or); padding-top: 4cqw; display: flex; justify-content: space-between; gap: 1em; }
+    .cap { font-size: .75rem; color: var(--texte-3); margin-top: .6rem; letter-spacing: .04em; }
+
+    .archi { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+    @media (max-width: 760px) { .archi { grid-template-columns: 1fr; } }
+    .copie { position: fixed; left: 50%; bottom: 2rem; transform: translate(-50%, 1rem); opacity: 0; background: rgba(40,40,44,.9); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--filet); padding: .6rem 1.1rem; border-radius: 999px; font-size: .875rem; transition: opacity 250ms ease, transform 350ms var(--ease); pointer-events: none; }
+    .copie.on { opacity: 1; transform: translate(-50%, 0); }
+    @media print { .nav, .sommaire, .copie { display: none; } .reveal { opacity: 1; transform: none; } }
+  </style>
+</head>
+<body class="kit">
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="marque" href="index.html" aria-label="LuxVault, accueil"><span class="platine">LUX</span><span class="or">VAULT</span></a>
+    <button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+    <ul class="nav-liens" id="menu">
+      <li><a href="#logo">Logo</a></li>
+      <li><a href="#couleurs">Couleurs</a></li>
+      <li><a href="#typo">Typographie</a></li>
+      <li><a href="#voix">Ton</a></li>
+      <li><a href="#applications">Applications</a></li>
+      <li><a class="btn btn-or" href="index.html">Voir le site</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <div class="hero" style="text-align:left;padding-bottom:4rem">
+    <div class="wrap" style="justify-items:start">
+      <span class="eyebrow">Brand kit · v1.0 · Novembre 2026</span>
+      <h1 class="display">La marque <span class="platine">Lux</span><span class="or">Vault</span>.</h1>
+      <p class="chapo" style="margin:0">Tout ce qu'il faut pour que chaque affiche, chaque story et chaque stand ressemble à LuxVault. Un document de référence pour l'équipe, les exposants, les partenaires et la presse.</p>
+      <nav class="sommaire" aria-label="Sommaire">
+        <a href="#essence">01 Essence</a><a href="#logo">02 Logo</a><a href="#couleurs">03 Couleurs</a><a href="#typo">04 Typographie</a><a href="#voix">05 Ton &amp; voix</a><a href="#applications">06 Applications</a><a href="#architecture">07 Architecture</a>
+      </nav>
+    </div>
+  </div>
+
+  <!-- 01 -->
+  <section id="essence"><div class="wrap">
+    <div class="chap"><b>01</b><div class="entete" style="margin:0"><h2 class="titre">Essence</h2><p class="chapo">LuxVault est le coffre où la communauté TCG du Luxembourg se retrouve. Premium dans la forme, accessible dans l'esprit.</p></div></div>
+    <div class="grille g3">
+      <div class="carte"><span class="num">MISSION</span><h3 class="sous-titre">Donner au Luxembourg ses rendez-vous de collectionneurs.</h3><p>Des conventions, des bourses d'échange et des tournois, toute l'année.</p></div>
+      <div class="carte"><span class="num">PROMESSE</span><h3 class="sous-titre">Un événement soigné, où l'on se sent chez soi.</h3><p>Exigeant sur l'organisation, chaleureux dans l'accueil, ouvert aux familles.</p></div>
+      <div class="carte"><span class="num">CONVICTION</span><h3 class="sous-titre">Une passion qui rend service.</h3><p>Le soutien à Minute Papillon ASBL fait partie de la marque, pas de sa communication.</p></div>
+    </div>
+    <div class="univers" style="justify-content:flex-start;margin-top:1.5rem"><span>Communauté</span><span>Exigence</span><span>Générosité</span><span>Transmission</span></div>
+  </div></section>
+
+  <!-- 02 -->
+  <section id="logo"><div class="wrap">
+    <div class="chap"><b>02</b><div class="entete" style="margin:0"><h2 class="titre">Logo</h2><p class="chapo">Platine pour « Lux », or pour « Vault ». Le logo vit sur le noir : c'est sa scène naturelle.</p></div></div>
+    <div class="grille g2">
+      <figure class="planche"><img src="assets/img/logo-clean.webp" alt="Logo principal LuxVault"><figcaption>Principal · site, affiches, vidéo</figcaption></figure>
+      <figure class="planche"><img src="assets/img/logo-full.webp" alt="Logo illustré LuxVault"><figcaption>Illustré · usage événementiel ponctuel</figcaption></figure>
+      <figure class="planche"><span class="mot zone"><span class="platine">LUX</span><span class="or">VAULT</span></span><figcaption>Mot-symbole · petits formats, zone de protection = hauteur du X</figcaption></figure>
+      <figure class="planche"><img src="assets/img/favicon.svg" alt="Monogramme V" style="mix-blend-mode:normal;height:6rem;border:1px solid var(--filet);border-radius:1.4rem"><figcaption>Monogramme · avatar, favicon, tampon</figcaption></figure>
+    </div>
+    <h3 class="sous-titre" style="margin:2.5rem 0 1rem">À ne pas faire</h3>
+    <div class="grille g4 interdits">
+      <figure class="planche" style="background:#f5f2ea"><span class="non">×</span><span class="mot"><span class="platine">LUX</span><span class="or">VAULT</span></span><figcaption>Sur fond clair</figcaption></figure>
+      <figure class="planche"><span class="non">×</span><span class="mot" style="transform:scaleX(1.5)"><span class="platine">LUX</span><span class="or">VAULT</span></span><figcaption>Déformer</figcaption></figure>
+      <figure class="planche"><span class="non">×</span><span class="mot" style="color:#e63946">LUX<span style="color:#3a86ff">VAULT</span></span><figcaption>Changer les couleurs</figcaption></figure>
+      <figure class="planche" style="background:linear-gradient(135deg,#7b2ff7,#f107a3)"><span class="non">×</span><span class="mot"><span class="platine">LUX</span><span class="or">VAULT</span></span><figcaption style="color:#fff">Fond chargé</figcaption></figure>
+    </div>
+    <p class="note" style="margin-top:1.25rem">Taille minimale : 120 px de large à l'écran, 30 mm en impression. Sur fond clair, utiliser la version monochrome noire (à produire en vectoriel).</p>
+  </div></section>
+
+  <!-- 03 -->
+  <section id="couleurs"><div class="wrap">
+    <div class="chap"><b>03</b><div class="entete" style="margin:0"><h2 class="titre">Couleurs</h2><p class="chapo">Beaucoup de noir, un peu de platine, de l'or avec parcimonie. Cliquez sur une teinte pour copier son code.</p></div></div>
+    <div class="nuances">
+      <button class="nuance" data-hex="#000000"><i style="background:#000"></i><div><strong>Noir Vault</strong><code>#000000</code><small>Fond principal</small></div></button>
+      <button class="nuance" data-hex="#161618"><i style="background:#161618"></i><div><strong>Graphite</strong><code>#161618</code><small>Cartes, surfaces</small></div></button>
+      <button class="nuance" data-hex="#D4A94A"><i style="background:linear-gradient(180deg,#f6e2a4,#d4a94a 45%,#a67a22)"></i><div><strong>Or Lux</strong><code>#D4A94A</code><small>Accent, actions, dates</small></div></button>
+      <button class="nuance" data-hex="#D9DBDF"><i style="background:linear-gradient(180deg,#fff,#d9dbdf 45%,#8e9197)"></i><div><strong>Platine</strong><code>#D9DBDF</code><small>Titres secondaires</small></div></button>
+      <button class="nuance" data-hex="#F1D78E"><i style="background:#f1d78e"></i><div><strong>Or clair</strong><code>#F1D78E</code><small>Survols, reflets</small></div></button>
+      <button class="nuance" data-hex="#8A6418"><i style="background:#8a6418"></i><div><strong>Or profond</strong><code>#8A6418</code><small>Or sur fond clair</small></div></button>
+      <button class="nuance" data-hex="#F5F2EA"><i style="background:#f5f2ea"></i><div><strong>Ivoire</strong><code>#F5F2EA</code><small>Sections claires, print</small></div></button>
+      <button class="nuance" data-hex="#A1A1A6"><i style="background:#a1a1a6"></i><div><strong>Gris texte</strong><code>#A1A1A6</code><small>Texte secondaire</small></div></button>
+    </div>
+    <div class="ratio" aria-hidden="true"><span style="flex:70;background:#161618"></span><span style="flex:20;background:#d9dbdf"></span><span style="flex:10;background:#d4a94a"></span></div>
+    <p class="note" style="margin-top:.75rem">Proportion cible : 70 % noir · 20 % platine et blanc · 10 % or. L'or signale ce qui compte : une date, une action, un chiffre.</p>
+  </div></section>
+
+  <!-- 04 -->
+  <section id="typo"><div class="wrap">
+    <div class="chap"><b>04</b><div class="entete" style="margin:0"><h2 class="titre">Typographie</h2><p class="chapo">Une seule famille, Inter, gratuite et disponible partout. Sur les appareils Apple, la police système prend le relais.</p></div></div>
+    <div class="specimen">
+      <div><small>Display<br>Bold 700 · interlettrage −3,5 %<br>interligne 1,03</small><p class="display">Ouvrez le coffre.</p></div>
+      <div><small>Titre<br>Bold 700 · −3 %<br>interligne 1,06</small><p class="titre">Bourse d'échange Pokémon &amp; TCG</p></div>
+      <div><small>Sous-titre<br>Semibold 600 · −1,5 %</small><p class="sous-titre">Dimanche 6 décembre 2026</p></div>
+      <div><small>Texte courant<br>Regular 400 · 17 px<br>interligne 1,5</small><p style="max-width:36em;color:var(--texte-2)">On vient avec son classeur, on repart avec la carte qui manquait. Les phrases sont courtes, concrètes, sans jargon.</p></div>
+      <div><small>Surtitre<br>Semibold 600 · capitales<br>interlettrage +22 %</small><p class="eyebrow">Trading · Events · Collectibles</p></div>
+    </div>
+  </div></section>
+
+  <!-- 05 -->
+  <section id="voix"><div class="wrap">
+    <div class="chap"><b>05</b><div class="entete" style="margin:0"><h2 class="titre">Ton &amp; voix</h2><p class="chapo">LuxVault parle comme un organisateur sûr de lui et content de vous voir. Jamais comme une publicité.</p></div></div>
+    <div class="grille g3" style="margin-bottom:2rem">
+      <div class="carte"><h3 class="sous-titre">Direct</h3><p>Une date, un lieu, une action. L'information d'abord.</p></div>
+      <div class="carte"><h3 class="sous-titre">Chaleureux</h3><p>On tutoie sur les réseaux, on vouvoie sur le site et avec les partenaires.</p></div>
+      <div class="carte"><h3 class="sous-titre">Sobre</h3><p>Pas de majuscules criardes, pas de rafales d'emojis, pas de superlatifs.</p></div>
+    </div>
+    <table class="voix">
+      <thead><tr><th>On écrit</th><th>On évite</th></tr></thead>
+      <tbody>
+        <tr><td>Rendez-vous le 6 décembre.</td><td>NE RATEZ SURTOUT PAS L'ÉVÉNEMENT DE L'ANNÉE !!!</td></tr>
+        <tr><td>29 stands, complet avant l'ouverture.</td><td>Un succès phénoménal et incroyable.</td></tr>
+        <tr><td>Venez avec votre classeur.</td><td>Profitez d'une expérience immersive unique.</td></tr>
+        <tr><td>Les bénéfices sont reversés à Minute Papillon.</td><td>Nous sommes fiers d'annoncer notre engagement RSE.</td></tr>
+      </tbody>
+    </table>
+    <p class="note" style="margin-top:1.25rem">Langues : français en priorité. Luxembourgeois, allemand et anglais bienvenus sur les réseaux et la signalétique.</p>
+  </div></section>
+
+  <!-- 06 -->
+  <section id="applications"><div class="wrap">
+    <div class="chap"><b>06</b><div class="entete" style="margin:0"><h2 class="titre">Applications</h2><p class="chapo">Le même squelette partout : la marque en haut, la date en grand, l'essentiel en bas.</p></div></div>
+    <div class="applis">
+      <div><div class="visuel carre">
+        <span class="m"><span class="platine">LUX</span><span class="or">VAULT</span></span>
+        <div><p class="p">Bourse d'échange</p><p class="t">Pokémon &amp; TCG.<br><span class="or">6 décembre.</span></p></div>
+        <div class="f"><span>Lieu à venir</span><span>luxtcgconvention.com</span></div>
+      </div><p class="cap">Post Instagram · 1080 × 1080</p></div>
+      <div><div class="visuel story">
+        <span class="m"><span class="platine">LUX</span><span class="or">VAULT</span></span>
+        <div><p class="p">Décembre 2026</p><p class="d or">06</p><p class="t" style="font-size:9cqw;margin-top:4cqw">Bourse d'échange</p></div>
+        <div class="f"><span>Infos en bio</span></div>
+      </div><p class="cap">Story · 1080 × 1920</p></div>
+      <div><div class="visuel affiche">
+        <span class="m"><span class="platine">LUX</span><span class="or">VAULT</span></span>
+        <div><p class="p">Dimanche</p><p class="d or">06.12</p><p class="t" style="margin-top:4cqw">Bourse d'échange Pokémon &amp; TCG</p></div>
+        <div class="f"><span>Au profit de Minute Papillon ASBL</span><span>luxtcgconvention.com</span></div>
+      </div><p class="cap">Affiche · A3 / A4</p></div>
+    </div>
+    <h3 class="sous-titre" style="margin:3rem 0 1rem">Composants</h3>
+    <div class="actions" style="justify-content:flex-start;align-items:center">
+      <span class="btn btn-or">Action principale</span><span class="btn btn-ligne">Action secondaire</span><span class="pastille"><i></i>Prochain rendez-vous</span><span class="etat vif">Prochainement</span><span class="etat">Terminé</span><span class="lien">Lien texte</span>
+    </div>
+    <p class="note" style="margin-top:1.25rem">Coins : 24 px sur les cartes, pilule sur les boutons. Un seul bouton doré par écran.</p>
+  </div></section>
+
+  <!-- 07 -->
+  <section id="architecture"><div class="wrap">
+    <div class="chap"><b>07</b><div class="entete" style="margin:0"><h2 class="titre">Architecture de marque</h2><p class="chapo">Trois noms, trois rôles. Ils ne se mélangent pas.</p></div></div>
+    <div class="archi">
+      <div class="carte"><span class="num">LA MARQUE</span><h3 class="sous-titre"><span class="platine">Lux</span><span class="or">Vault</span></h3><p>L'organisateur. Signe les événements, le site, la billetterie, les partenariats. Noir, or, platine.</p></div>
+      <div class="carte"><span class="num">LE FONDATEUR</span><h3 class="sous-titre">Pokébubul</h3><p>Le créateur de contenu. Incarne, raconte, invite. Garde son univers coloré sur ses propres réseaux ; apparaît sur LuxVault en mention « fondé par ».</p></div>
+      <div class="carte"><span class="num">LE STUDIO</span><h3 class="sous-titre">Beyond Holo</h3><p>Le design. Mention en pied de page et de document : « Design par Beyond Holo pour Pokébubul ».</p></div>
+    </div>
+  </div></section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="bas" style="border:0;padding:0">
+      <span>© <span data-annee>2026</span> LuxVault · Brand kit v1.0</span>
+      <span>Design par <strong>Beyond Holo</strong> pour <strong>Pokébubul</strong></span>
+    </div>
+  </div>
+</footer>
+
+<div class="copie" role="status" aria-live="polite"></div>
+<script src="assets/js/main.js?v=2" defer></script>
+<script>
+  const bulle = document.querySelector(".copie"); let t;
+  document.querySelectorAll(".nuance").forEach((b) => b.addEventListener("click", async () => {
+    try { await navigator.clipboard.writeText(b.dataset.hex); bulle.textContent = b.dataset.hex + " copié"; }
+    catch { bulle.textContent = b.dataset.hex; }
+    bulle.classList.add("on"); clearTimeout(t); t = setTimeout(() => bulle.classList.remove("on"), 1600);
+  }));
+</script>
+</body>
+</html>
