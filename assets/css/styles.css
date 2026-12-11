@@ -391,3 +391,6 @@ footer { border-top: 1px solid var(--filet); padding: 3rem 0 2.5rem; font-size: 
   .nav-liens { gap: 1.05rem; }
   .langues button { padding-inline: 0.45rem; }
 }
+
+/* Compte à rebours masqué une fois la date passée */
+.compte[hidden] { display: none; }
