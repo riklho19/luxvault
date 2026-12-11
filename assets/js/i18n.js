@@ -11,8 +11,8 @@ const T = {
   [`Réservez un stand ou devenez partenaire des conventions et bourses d'échange LuxVault au Luxembourg.`]: [`Book a stand or become a partner of LuxVault conventions and trade days in Luxembourg.`, `Buchen Sie einen Stand oder werden Sie Partner der LuxVault-Conventions und Tauschbörsen in Luxemburg.`],
 
   // ----- Navigation
-  [`Agenda`]: [`Events`, `Termine`],
-  [`Formats`]: [`Formats`, `Formate`],
+  [`Nos événements`]: [`Our events`, `Unsere Events`],
+  [`Agenda`]: [`Calendar`, `Termine`],
   [`Exposants`]: [`Exhibitors`, `Aussteller`],
   [`Engagement`]: [`Our cause`, `Engagement`],
   [`Presse`]: [`Press`, `Presse`],
@@ -46,9 +46,8 @@ const T = {
   [`Réserver une table`]: [`Book a table`, `Tisch reservieren`],
 
   // ----- Formats
-  [`Ce que nous organisons`]: [`What we organise`, `Was wir veranstalten`],
-  [`Bien plus que des événements.`]: [`More than just events.`, `Mehr als nur Events.`],
-  [`LuxVault s'adresse à toutes celles et ceux qui aiment les cartes à collectionner au Luxembourg : collectionneurs, échangeurs, acheteurs, vendeurs et joueurs. Trois formats pour se retrouver toute l'année.`]: [`LuxVault is for everyone who loves trading card games in Luxembourg: collectors, traders, buyers, sellers and players. Three formats to bring people together all year round.`, `LuxVault ist für alle da, die Sammelkartenspiele in Luxemburg lieben: Sammler, Tauschfreunde, Käufer, Verkäufer und Spieler. Drei Formate, um sich das ganze Jahr über zu treffen.`],
+  [`Trois façons de <span class="or">se retrouver.</span>`]: [`Three ways to <span class="or">get together.</span>`, `Drei Arten, <span class="or">sich zu treffen.</span>`],
+  [`LuxVault s'adresse à toutes celles et ceux qui aiment les cartes à collectionner au Luxembourg : collectionneurs, échangeurs, acheteurs, vendeurs et joueurs. Des rendez-vous toute l'année.`]: [`LuxVault is for everyone who loves trading card games in Luxembourg: collectors, traders, buyers, sellers and players. With events all year round.`, `LuxVault ist für alle da, die Sammelkartenspiele in Luxemburg lieben: Sammler, Tauschfreunde, Käufer, Verkäufer und Spieler. Mit Terminen das ganze Jahr über.`],
   [`Conventions`]: [`Conventions`, `Conventions`],
   [`Les grands rendez-vous de l'année. Des dizaines de stands, des créateurs, des animations et des invités, sur une journée entière.`]: [`The big dates of the year. Dozens of stands, creators, activities and guests, across a full day.`, `Die großen Termine des Jahres. Dutzende Stände, Kreative, Programm und Gäste, einen ganzen Tag lang.`],
   [`Exposants de toute la Grande Région`]: [`Exhibitors from across the Greater Region`, `Aussteller aus der ganzen Großregion`],

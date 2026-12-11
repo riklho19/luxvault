@@ -12,7 +12,9 @@
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="assets/css/styles.css?v=5">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+  <script>document.documentElement.classList.add("js")</script>
+  <link rel="stylesheet" href="assets/css/styles.css?v=6">
 </head>
 <body>
 
@@ -21,8 +23,8 @@
     <a class="marque" href="index.html" aria-label="LuxVault, accueil"><span class="platine">LUX</span><span class="or">VAULT</span></a>
     <button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
     <ul class="nav-liens" id="menu">
+      <li><a href="#evenements">Nos événements</a></li>
       <li><a href="#agenda">Agenda</a></li>
-      <li><a href="#formats">Formats</a></li>
       <li><a href="exposants.html">Exposants</a></li>
       <li><a href="#engagement">Engagement</a></li>
       <li><a href="#presse">Presse</a></li>
@@ -39,7 +41,7 @@
   <section class="hero">
     <div class="wrap">
       <a class="pastille" href="#prochain"><i></i>Prochain rendez-vous · dimanche 6 décembre 2026</a>
-      <img class="hero-logo" src="assets/img/logo-clean.webp" alt="LuxVault — Trading, Events, Collectibles" width="1774" height="887">
+      <img class="hero-logo" src="assets/img/logo-clean-1000.webp" alt="LuxVault — Trading, Events, Collectibles" width="1000" height="500" fetchpriority="high" decoding="async">
       <h1 class="display">Le <span class="nb">rendez-vous</span> des <span class="or">collectionneurs</span> au Luxembourg.</h1>
       <p class="chapo">Conventions, bourses d'échange et tournois de cartes à collectionner. Toute l'année, au cœur de la Grande Région.</p>
       <div class="actions">
@@ -47,6 +49,25 @@
         <a class="btn btn-ligne" href="exposants.html">Devenir exposant</a>
       </div>
     </div>
+    <div class="ruban" role="group" aria-label="Photos de la première édition">
+      <div class="ruban-piste">
+        <img src="assets/img/edition-1/tcg-5-640.webp" alt="Étal de cartes à collectionner sur un stand" width="640" height="360" decoding="async">
+        <img src="assets/img/edition-1/tcg-47-640.webp" alt="Visiteurs devant les stands dans la salle Festikuss" width="640" height="360" decoding="async">
+        <img src="assets/img/edition-1/tcg-28-640.webp" alt="Classeur de cartes feuilleté par un collectionneur" width="640" height="360" decoding="async">
+        <img src="assets/img/edition-1/tcg-12-640.webp" alt="Création artisanale peinte à la main" width="640" height="360" decoding="async">
+        <img src="assets/img/edition-1/tcg-44-640.webp" alt="Joueurs en plein tournoi" width="640" height="360" decoding="async">
+        <img src="assets/img/edition-1/tcg-62-640.webp" alt="Cartes rangées dans un classeur" width="640" height="360" decoding="async">
+        <img src="assets/img/edition-1/tcg-4-640.webp" alt="Allée de la convention" width="640" height="360" decoding="async">
+        <img src="assets/img/edition-1/tcg-5-640.webp" alt="" width="640" height="360" decoding="async" aria-hidden="true" loading="lazy">
+        <img src="assets/img/edition-1/tcg-47-640.webp" alt="" width="640" height="360" decoding="async" aria-hidden="true" loading="lazy">
+        <img src="assets/img/edition-1/tcg-28-640.webp" alt="" width="640" height="360" decoding="async" aria-hidden="true" loading="lazy">
+        <img src="assets/img/edition-1/tcg-12-640.webp" alt="" width="640" height="360" decoding="async" aria-hidden="true" loading="lazy">
+        <img src="assets/img/edition-1/tcg-44-640.webp" alt="" width="640" height="360" decoding="async" aria-hidden="true" loading="lazy">
+        <img src="assets/img/edition-1/tcg-62-640.webp" alt="" width="640" height="360" decoding="async" aria-hidden="true" loading="lazy">
+        <img src="assets/img/edition-1/tcg-4-640.webp" alt="" width="640" height="360" decoding="async" aria-hidden="true" loading="lazy">
+      </div>
+    </div>
+    <p class="ruban-credit">Photos © René Pfeiffer / RTL, reproduites avec l'accord de RTL.</p>
   </section>
 
   <!-- PROCHAIN ÉVÉNEMENT -->
@@ -81,32 +102,41 @@
     </div>
   </section>
 
-  <!-- FORMATS -->
-  <section id="formats">
+  <!-- NOS ÉVÉNEMENTS -->
+  <section id="evenements">
     <div class="wrap">
       <div class="entete reveal">
-        <span class="eyebrow">Ce que nous organisons</span>
-        <h2 class="titre">Bien plus que des événements.</h2>
-        <p class="chapo">LuxVault s'adresse à toutes celles et ceux qui aiment les cartes à collectionner au Luxembourg : collectionneurs, échangeurs, acheteurs, vendeurs et joueurs. Trois formats pour se retrouver toute l'année.</p>
+        <span class="eyebrow">Nos événements</span>
+        <h2 class="titre">Trois façons de <span class="or">se retrouver.</span></h2>
+        <p class="chapo">LuxVault s'adresse à toutes celles et ceux qui aiment les cartes à collectionner au Luxembourg : collectionneurs, échangeurs, acheteurs, vendeurs et joueurs. Des rendez-vous toute l'année.</p>
       </div>
       <div class="grille g3">
-        <article class="carte reveal">
-          <span class="num">01</span>
-          <h3 class="sous-titre">Conventions</h3>
-          <p>Les grands rendez-vous de l'année. Des dizaines de stands, des créateurs, des animations et des invités, sur une journée entière.</p>
-          <ul><li>Exposants de toute la Grande Région</li><li>Artisans et créateurs</li><li>Espace d'échange libre</li></ul>
+        <article class="carte illustree reveal">
+          <img src="assets/img/edition-1/tcg-47-640.webp" alt="" loading="lazy" decoding="async" width="640" height="360">
+          <div class="carte-corps">
+            <span class="num">01</span>
+            <h3 class="sous-titre">Conventions</h3>
+            <p>Les grands rendez-vous de l'année. Des dizaines de stands, des créateurs, des animations et des invités, sur une journée entière.</p>
+            <ul><li>Exposants de toute la Grande Région</li><li>Artisans et créateurs</li><li>Espace d'échange libre</li></ul>
+          </div>
         </article>
-        <article class="carte reveal">
-          <span class="num">02</span>
-          <h3 class="sous-titre">Bourses d'échange</h3>
-          <p>Le format historique de LuxVault. On vient avec son classeur, on repart avec la carte qui manquait.</p>
-          <ul><li>Tables d'échange entre passionnés</li><li>Accessible aux débutants et aux enfants</li><li>Plusieurs dates par an</li></ul>
+        <article class="carte illustree reveal">
+          <img src="assets/img/edition-1/tcg-28-640.webp" alt="" loading="lazy" decoding="async" width="640" height="360">
+          <div class="carte-corps">
+            <span class="num">02</span>
+            <h3 class="sous-titre">Bourses d'échange</h3>
+            <p>Le format historique de LuxVault. On vient avec son classeur, on repart avec la carte qui manquait.</p>
+            <ul><li>Tables d'échange entre passionnés</li><li>Accessible aux débutants et aux enfants</li><li>Plusieurs dates par an</li></ul>
+          </div>
         </article>
-        <article class="carte reveal">
-          <span class="num">03</span>
-          <h3 class="sous-titre">Tournois</h3>
-          <p>Pour celles et ceux qui préfèrent jouer leurs cartes plutôt que les ranger. Organisés lors des conventions ou en dates dédiées.</p>
-          <ul><li>Formats encadrés par des joueurs confirmés</li><li>Lots pour les meilleurs classements</li><li>Inscriptions en ligne</li></ul>
+        <article class="carte illustree reveal">
+          <img src="assets/img/edition-1/tcg-44-640.webp" alt="" loading="lazy" decoding="async" width="640" height="360">
+          <div class="carte-corps">
+            <span class="num">03</span>
+            <h3 class="sous-titre">Tournois</h3>
+            <p>Pour celles et ceux qui préfèrent jouer leurs cartes plutôt que les ranger. Organisés lors des conventions ou en dates dédiées.</p>
+            <ul><li>Formats encadrés par des joueurs confirmés</li><li>Lots pour les meilleurs classements</li><li>Inscriptions en ligne</li></ul>
+          </div>
         </article>
       </div>
     </div>
@@ -361,7 +391,7 @@
   </div>
 </footer>
 
-<script src="assets/js/i18n.js?v=4" defer></script>
-<script src="assets/js/main.js?v=3" defer></script>
+<script src="assets/js/i18n.js?v=5" defer></script>
+<script src="assets/js/main.js?v=4" defer></script>
 </body>
 </html>

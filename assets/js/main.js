@@ -27,9 +27,18 @@ const aReveler = document.querySelectorAll(".reveal");
 if ("IntersectionObserver" in window) {
   const io = new IntersectionObserver(
     (entrees) => entrees.forEach((e) => {
-      if (e.isIntersecting) { e.target.classList.add("vu"); io.unobserve(e.target); }
+      if (!e.isIntersecting) return;
+      // Les cartes d'une même rangée arrivent l'une après l'autre
+      const el = e.target;
+      const rang = el.parentElement.classList.contains("grille") ? [...el.parentElement.children].indexOf(el) : 0;
+      if (rang) {
+        el.style.transitionDelay = `${Math.min(rang, 3) * 70}ms`;
+        setTimeout(() => (el.style.transitionDelay = ""), 1000);
+      }
+      el.classList.add("vu");
+      io.unobserve(el);
     }),
-    { rootMargin: "0px 0px -8% 0px", threshold: 0.08 }
+    { rootMargin: "0px 0px -4% 0px", threshold: 0.05 }
   );
   aReveler.forEach((el) => io.observe(el));
 } else {
