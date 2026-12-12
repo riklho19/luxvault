@@ -130,8 +130,8 @@ const T = {
 
   // ----- Engagement
   [`Notre engagement`]: [`Our cause`, `Unser Engagement`],
-  [`Collectionner, c'est mieux quand ça sert à quelque chose.`]: [`Collecting is better when it does some good.`, `Sammeln ist schöner, wenn es Gutes bewirkt.`],
-  [`Depuis le premier jour, LuxVault soutient <strong>Minute Papillon ASBL</strong>, association luxembourgeoise qui accompagne les femmes ayant vécu un traumatisme lié à la maternité.`]: [`Since day one, LuxVault has supported <strong>Minute Papillon ASBL</strong>, a Luxembourg non-profit that helps women who have experienced trauma related to motherhood.`, `Vom ersten Tag an unterstützt LuxVault <strong>Minute Papillon ASBL</strong>, eine luxemburgische Vereinigung, die Frauen nach traumatischen Erfahrungen rund um die Mutterschaft begleitet.`],
+  [`Aux côtés de Minute Papillon, depuis le premier jour.`]: [`Standing with Minute Papillon since day one.`, `An der Seite von Minute Papillon, vom ersten Tag an.`],
+  [`<strong>Minute Papillon ASBL</strong> est une association luxembourgeoise qui accompagne les femmes ayant vécu un traumatisme lié à la maternité.`]: [`<strong>Minute Papillon ASBL</strong> is a Luxembourg non-profit that helps women who have experienced trauma related to motherhood.`, `<strong>Minute Papillon ASBL</strong> ist eine luxemburgische Vereinigung, die Frauen nach traumatischen Erfahrungen rund um die Mutterschaft begleitet.`],
   [`L'association est présente sur nos événements avec son propre stand : venez les rencontrer.`]: [`The association has its own stand at our events: come and meet them.`, `Die Vereinigung ist bei unseren Events mit einem eigenen Stand vertreten: Kommen Sie vorbei.`],
   [`En savoir plus sur le partenariat`]: [`More about the partnership`, `Mehr über die Partnerschaft`],
   [`des bénéfices de la première convention reversés à Minute Papillon.`]: [`of the first convention's proceeds donated to Minute Papillon.`, `des Erlöses der ersten Convention an Minute Papillon gespendet.`],
