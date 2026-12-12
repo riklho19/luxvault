@@ -136,11 +136,11 @@ section { padding-block: clamp(4.5rem, 11vw, 9rem); }
 /* ---------- Hero ---------- */
 .hero { position: relative; padding-top: clamp(6rem, 12vw, 8.5rem); padding-bottom: clamp(4rem, 8vw, 6rem); text-align: center; overflow: hidden; }
 .hero::before {
-  content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  content: ""; position: absolute; inset: 0; pointer-events: none;
   background: radial-gradient(70% 50% at 50% 26%, rgba(212, 169, 74, 0.2), transparent 70%);
 }
 .hero .wrap { position: relative; display: grid; justify-items: center; gap: 1.5rem; }
-.hero-logo { width: min(100%, 27rem); -webkit-mask-image: radial-gradient(closest-side, #000 72%, transparent 100%); mask-image: radial-gradient(closest-side, #000 72%, transparent 100%); margin-bottom: -1rem; }
+.hero-logo { width: min(100%, 30rem); margin-block: -0.5rem -0.75rem; }
 .hero .chapo { margin-inline: auto; }
 .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; justify-content: center; }
 
