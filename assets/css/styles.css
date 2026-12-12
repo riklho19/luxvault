@@ -394,3 +394,9 @@ footer { border-top: 1px solid var(--filet); padding: 3rem 0 2.5rem; font-size: 
 
 /* Compte à rebours masqué une fois la date passée */
 .compte[hidden] { display: none; }
+
+/* ---------- Photos : cadrages ---------- */
+.ruban img { height: clamp(8.5rem, 18vw, 13.5rem); }
+.carte.illustree > img { aspect-ratio: 3 / 2; }
+.carte.illustree > img[src*="tcg-44"] { object-position: 72% 50%; }
+.carte.illustree > img[src*="tcg-47"] { object-position: 60% 40%; }
