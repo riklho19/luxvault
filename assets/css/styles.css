@@ -403,3 +403,14 @@ footer { border-top: 1px solid var(--filet); padding: 3rem 0 2.5rem; font-size: 
 
 /* ---------- Fiche événement sur deux jours ---------- */
 .billet-date .jour.deux { font-size: clamp(3.5rem, 6.4vw, 4.9rem); letter-spacing: -0.04em; line-height: 1; white-space: nowrap; }
+
+/* ---------- Espace partenaires ---------- */
+.logos { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.75rem; }
+.logos li { aspect-ratio: 3 / 2; border-radius: var(--rayon-s); background: var(--graphite); border: 1px solid var(--filet); display: grid; }
+.logos a { display: grid; place-items: center; padding: 1.25rem; text-align: center; border-radius: inherit; }
+.logos img { max-width: 100%; max-height: 4.5rem; width: auto; object-fit: contain; }
+.logos .libre { background: none; border-style: dashed; border-color: rgba(255, 255, 255, 0.18); transition: border-color 300ms ease; }
+.logos .libre a { font-size: 0.8125rem; font-weight: 500; color: var(--texte-3); transition: color 200ms ease; }
+.logos .libre:hover { border-color: var(--filet-or); }
+.logos .libre:hover a { color: var(--or-clair); }
+@media (max-width: 760px) { .logos { grid-template-columns: 1fr 1fr; } }

@@ -90,7 +90,7 @@ const T = {
   [`Retour sur la 1<sup>re</sup> édition`]: [`Looking back at the 1st edition`, `Rückblick auf die 1. Ausgabe`],
   [`Soleuvre, 19 septembre 2026.<br><span class="platine">Là où tout a commencé.</span>`]: [`Soleuvre, 19 September 2026.<br><span class="platine">Where it all began.</span>`, `Soleuvre, 19. September 2026.<br><span class="platine">Wo alles begann.</span>`],
   [`Des bourses d'échange improvisées sur un terrain de foot à Sanem à une salle Festikuss complète : la première convention a posé les bases de ce que LuxVault veut devenir.`]: [`From improvised trade meet-ups on a football pitch in Sanem to a fully booked Festikuss hall: the first convention laid the foundations for what LuxVault wants to become.`, `Von improvisierten Tauschtreffen auf einem Fußballplatz in Sanem bis zum ausgebuchten Festikuss-Saal: Die erste Convention hat den Grundstein für das gelegt, was LuxVault werden will.`],
-  [`stands, complet avant l'ouverture`]: [`stands, fully booked before opening`, `Stände, schon vor Beginn ausgebucht`],
+  [`stands confirmés`]: [`confirmed stands`, `bestätigte Stände`],
   [`univers à l'honneur`]: [`featured games`, `Spiele im Mittelpunkt`],
   [`9h–18h`]: [`9am–6pm`, `9–18 Uhr`],
   [`une journée entière d'échanges`]: [`a full day of trading`, `ein ganzer Tag voller Tauschgeschäfte`],
@@ -131,7 +131,12 @@ const T = {
   [`Aux côtés de Minute Papillon, depuis le premier jour.`]: [`Standing with Minute Papillon since day one.`, `An der Seite von Minute Papillon, vom ersten Tag an.`],
   [`<strong>Minute Papillon ASBL</strong> est une association luxembourgeoise qui accompagne les femmes ayant vécu un traumatisme lié à la maternité.`]: [`<strong>Minute Papillon ASBL</strong> is a Luxembourg non-profit that helps women who have experienced trauma related to motherhood.`, `<strong>Minute Papillon ASBL</strong> ist eine luxemburgische Vereinigung, die Frauen nach traumatischen Erfahrungen rund um die Mutterschaft begleitet.`],
   [`L'association est présente sur nos événements avec son propre stand : venez les rencontrer.`]: [`The association has its own stand at our events: come and meet them.`, `Die Vereinigung ist bei unseren Events mit einem eigenen Stand vertreten: Kommen Sie vorbei.`],
-  [`En savoir plus sur le partenariat`]: [`More about the partnership`, `Mehr über die Partnerschaft`],
+  [`En savoir plus sur l'association`]: [`More about the association`, `Mehr über die Vereinigung`],
+
+  // ----- Partenaires
+  [`Ils accompagnent LuxVault.`]: [`They stand with LuxVault.`, `Sie begleiten LuxVault.`],
+  [`Les partenaires de la Lux TCG Convention seront annoncés ici.`]: [`The partners of the Lux TCG Convention will be announced here.`, `Die Partner der Lux TCG Convention werden hier bekannt gegeben.`],
+  [`Votre logo ici`]: [`Your logo here`, `Ihr Logo hier`],
   [`des bénéfices de la première convention reversés à Minute Papillon.`]: [`of the first convention's proceeds donated to Minute Papillon.`, `des Erlöses der ersten Convention an Minute Papillon gespendet.`],
 
   // ----- Presse
@@ -140,7 +145,7 @@ const T = {
   [`TCG Convention : Pokémon, One Piece, Yu-Gi-Oh! — le reportage en 71 photos`]: [`TCG Convention: Pokémon, One Piece, Yu-Gi-Oh! — the full story in 71 photos`, `TCG Convention: Pokémon, One Piece, Yu-Gi-Oh! — die Reportage in 71 Fotos`],
   [`Le photographe René Pfeiffer a suivi toute la journée du 19 septembre à Soleuvre.`]: [`Photographer René Pfeiffer covered the whole day in Soleuvre on 19 September.`, `Fotograf René Pfeiffer hat den ganzen Tag am 19. September in Soleuvre begleitet.`],
   [`19 septembre 2026 · Reportage photo`]: [`19 September 2026 · Photo report`, `19. September 2026 · Fotoreportage`],
-  [`Portrait d'Andy avant sa première convention : les débuts à Sanem, les 29 stands réservés et le soutien à Minute Papillon.`]: [`A profile of Andy ahead of his first convention: the early days in Sanem, the 29 booked stands and the support for Minute Papillon. (Article in French)`, `Ein Porträt von Andy vor seiner ersten Convention: die Anfänge in Sanem, 29 gebuchte Stände und die Unterstützung für Minute Papillon. (Artikel auf Französisch)`],
+  [`Portrait d'Andy avant sa première convention : les débuts à Sanem, les stands déjà réservés et le soutien à Minute Papillon.`]: [`A profile of Andy ahead of his first convention: the early days in Sanem, the stands already booked and the support for Minute Papillon. (Article in French)`, `Ein Porträt von Andy vor seiner ersten Convention: die Anfänge in Sanem, die bereits gebuchten Stände und die Unterstützung für Minute Papillon. (Artikel auf Französisch)`],
   [`L'annonce de la journée : tournois, échanges entre passionnés et recette reversée à l'association.`]: [`The announcement of the day: tournaments, trading between fans and proceeds donated to the association. (Article in French)`, `Die Ankündigung des Tages: Turniere, Tausch unter Fans und der Erlös für die Vereinigung. (Artikel auf Französisch)`],
   [`16 septembre 2026 · Article`]: [`16 September 2026 · Article`, `16. September 2026 · Artikel`],
 
@@ -233,7 +238,7 @@ const T = {
   [`Envoyer ma candidature`]: [`Send my application`, `Bewerbung absenden`],
   [`Partenaires &amp; sponsors`]: [`Partners &amp; sponsors`, `Partner &amp; Sponsoren`],
   [`Associez votre marque à la scène TCG luxembourgeoise.`]: [`Put your brand alongside Luxembourg's TCG scene.`, `Verbinden Sie Ihre Marke mit der luxemburgischen TCG-Szene.`],
-  [`Visibilité sur place et en ligne, dotation de tournois, espaces dédiés : construisons un partenariat à votre mesure, avec une part reversée à Minute Papillon ASBL.`]: [`On-site and online visibility, tournament prizes, dedicated areas: let's build a partnership that fits you, with a share donated to Minute Papillon ASBL.`, `Sichtbarkeit vor Ort und online, Turnierpreise, eigene Bereiche: Gestalten wir eine Partnerschaft nach Maß, mit einem Anteil für Minute Papillon ASBL.`],
+  [`Visibilité sur place et en ligne, dotation de tournois, espaces dédiés : construisons un partenariat à votre mesure.`]: [`On-site and online visibility, tournament prizes, dedicated areas: let's build a partnership that fits you.`, `Sichtbarkeit vor Ort und online, Turnierpreise, eigene Bereiche: Gestalten wir eine Partnerschaft nach Maß.`],
   [`Demander le dossier de partenariat`]: [`Request the partnership pack`, `Partnerunterlagen anfordern`],
 };
 
