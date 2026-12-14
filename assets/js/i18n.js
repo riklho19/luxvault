@@ -95,7 +95,7 @@ const T = {
   [`9h–18h`]: [`9am–6pm`, `9–18 Uhr`],
   [`une journée entière d'échanges`]: [`a full day of trading`, `ein ganzer Tag voller Tauschgeschäfte`],
   [`100 %`]: [`100%`, `100 %`],
-  [`des bénéfices reversés à Minute Papillon`]: [`of proceeds donated to Minute Papillon`, `des Erlöses an Minute Papillon gespendet`],
+  [`des bénéfices de cette édition reversés à Minute Papillon`]: [`of this edition's proceeds donated to Minute Papillon`, `des Erlöses dieser Ausgabe an Minute Papillon gespendet`],
   [`Photos © René Pfeiffer / RTL, reproduites avec l'accord de RTL.`]: [`Photos © René Pfeiffer / RTL, reproduced with RTL's permission.`, `Fotos © René Pfeiffer / RTL, Wiedergabe mit Genehmigung von RTL.`],
   [`Voir les 71 photos sur RTL.lu`]: [`See all 71 photos on RTL.lu`, `Alle 71 Fotos auf RTL.lu ansehen`],
   [`Visiteurs devant les stands dans la salle Festikuss`]: [`Visitors at the stands in the Festikuss hall`, `Besucher an den Ständen im Festikuss-Saal`],
@@ -133,7 +133,6 @@ const T = {
   [`L'association est présente sur nos événements avec son propre stand : venez les rencontrer.`]: [`The association has its own stand at our events: come and meet them.`, `Die Vereinigung ist bei unseren Events mit einem eigenen Stand vertreten: Kommen Sie vorbei.`],
   [`En savoir plus sur le partenariat`]: [`More about the partnership`, `Mehr über die Partnerschaft`],
   [`des bénéfices de la première convention reversés à Minute Papillon.`]: [`of the first convention's proceeds donated to Minute Papillon.`, `des Erlöses der ersten Convention an Minute Papillon gespendet.`],
-  [`L'objectif n'a jamais été de gagner de l'argent, mais de créer une communauté et d'aider l'association.`]: [`The goal was never to make money, but to build a community and help the association.`, `Es ging nie darum, Geld zu verdienen, sondern eine Community aufzubauen und der Vereinigung zu helfen.`],
 
   // ----- Presse
   [`Ils en parlent`]: [`In the news`, `Im Gespräch`],
@@ -165,8 +164,8 @@ const T = {
   [`En déposant une candidature sur la page <a class="lien" href="exposants.html">Exposants</a>. Le nombre de stands est limité : la première édition affichait complet avant l'ouverture.`]: [`By applying on the <a class="lien" href="exposants.html">Exhibitors</a> page. The number of stands is limited: the first edition was fully booked before opening.`, `Mit einer Bewerbung auf der Seite <a class="lien" href="exposants.html">Aussteller</a>. Die Zahl der Stände ist begrenzt: Die erste Ausgabe war schon vor Beginn ausgebucht.`],
   [`Je ne connais rien aux cartes. Est-ce que c'est pour moi ?`]: [`I know nothing about cards. Is this for me?`, `Ich kenne mich mit Karten nicht aus. Ist das etwas für mich?`],
   [`Oui. Exposants et bénévoles sont là pour expliquer, conseiller et aider à démarrer une collection sans se tromper.`]: [`Yes. Exhibitors and volunteers are there to explain, advise and help you start a collection on the right foot.`, `Ja. Aussteller und Helfer erklären, beraten und helfen beim Einstieg in die eigene Sammlung.`],
-  [`À quoi servent les bénéfices ?`]: [`Where do the proceeds go?`, `Wofür wird der Erlös verwendet?`],
-  [`LuxVault soutient Minute Papillon ASBL. L'intégralité des bénéfices de la première convention lui a été reversée.`]: [`LuxVault supports Minute Papillon ASBL. All proceeds from the first convention were donated to the association.`, `LuxVault unterstützt Minute Papillon ASBL. Der gesamte Erlös der ersten Convention wurde der Vereinigung gespendet.`],
+  [`Quel est le lien avec Minute Papillon ?`]: [`What is the link with Minute Papillon?`, `Was verbindet LuxVault mit Minute Papillon?`],
+  [`LuxVault soutient Minute Papillon ASBL depuis ses débuts. Les bénéfices de la première convention lui ont été reversés en intégralité.`]: [`LuxVault has supported Minute Papillon ASBL since the beginning. All proceeds from the first convention were donated to the association.`, `LuxVault unterstützt Minute Papillon ASBL von Anfang an. Der gesamte Erlös der ersten Convention wurde der Vereinigung gespendet.`],
 
   // ----- Contact
   [`Contact`]: [`Contact`, `Kontakt`],
