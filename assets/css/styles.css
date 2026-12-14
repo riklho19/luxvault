@@ -400,3 +400,6 @@ footer { border-top: 1px solid var(--filet); padding: 3rem 0 2.5rem; font-size: 
 .carte.illustree > img { aspect-ratio: 3 / 2; }
 .carte.illustree > img[src*="tcg-44"] { object-position: 72% 50%; }
 .carte.illustree > img[src*="tcg-47"] { object-position: 60% 40%; }
+
+/* ---------- Fiche événement sur deux jours ---------- */
+.billet-date .jour.deux { font-size: clamp(3.5rem, 6.4vw, 4.9rem); letter-spacing: -0.04em; line-height: 1; white-space: nowrap; }

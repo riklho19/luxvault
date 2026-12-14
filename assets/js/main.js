@@ -2,7 +2,7 @@
 // À RENSEIGNER : adresse de contact officielle (utilisée par les formulaires).
 const CONTACT_EMAIL = "contact@luxvault.lu";
 // Prochain événement (heure d'ouverture à confirmer).
-const PROCHAIN = new Date("2026-12-06T09:00:00+01:00");
+const PROCHAIN = new Date("2027-06-12T09:00:00+02:00");
 
 // Navigation : filet au défilement + menu mobile
 const nav = document.querySelector(".nav");
