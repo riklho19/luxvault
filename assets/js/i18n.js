@@ -131,7 +131,6 @@ const T = {
   [`Aux côtés de Minute Papillon, depuis le premier jour.`]: [`Standing with Minute Papillon since day one.`, `An der Seite von Minute Papillon, vom ersten Tag an.`],
   [`<strong>Minute Papillon ASBL</strong> est une association luxembourgeoise qui accompagne les femmes ayant vécu un traumatisme lié à la maternité.`]: [`<strong>Minute Papillon ASBL</strong> is a Luxembourg non-profit that helps women who have experienced trauma related to motherhood.`, `<strong>Minute Papillon ASBL</strong> ist eine luxemburgische Vereinigung, die Frauen nach traumatischen Erfahrungen rund um die Mutterschaft begleitet.`],
   [`L'association est présente sur nos événements avec son propre stand : venez les rencontrer.`]: [`The association has its own stand at our events: come and meet them.`, `Die Vereinigung ist bei unseren Events mit einem eigenen Stand vertreten: Kommen Sie vorbei.`],
-  [`En savoir plus sur l'association`]: [`More about the association`, `Mehr über die Vereinigung`],
 
   // ----- Partenaires
   [`Ils accompagnent LuxVault.`]: [`They stand with LuxVault.`, `Sie begleiten LuxVault.`],
