@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
   <script>document.documentElement.classList.add("js")</script>
-  <link rel="stylesheet" href="assets/css/styles.css?v=11">
+  <link rel="stylesheet" href="assets/css/styles.css?v=12">
 </head>
 <body>
 
@@ -38,7 +38,7 @@
       <span class="eyebrow">Exposants &amp; partenaires</span>
       <h1 class="display">Prenez place <span class="or">dans le coffre.</span></h1>
       <p class="chapo" style="margin:0">Boutiques, vendeurs indépendants, artistes, créateurs : rejoignez les événements LuxVault et rencontrez une communauté de collectionneurs venue de toute la Grande Région.</p>
-      <div class="actions"><a class="btn btn-or" href="#candidature">Déposer une candidature</a><a class="btn btn-ligne" href="#sponsors">Devenir partenaire</a></div>
+      <div class="actions"><a class="btn btn-or" href="#stands">Réserver un stand</a><a class="btn btn-ligne" href="#sponsors">Devenir partenaire</a></div>
     </div>
   </section>
 
@@ -49,10 +49,10 @@
         <h2 class="titre">Quatre étapes, sans surprise.</h2>
       </div>
       <div class="grille g4">
-        <div class="carte reveal"><span class="num">01</span><h3 class="sous-titre">Candidature</h3><p>Vous présentez votre activité et ce que vous proposez, en deux minutes.</p></div>
-        <div class="carte reveal"><span class="num">02</span><h3 class="sous-titre">Sélection</h3><p>Nous veillons à l'équilibre entre univers et types de stands.</p></div>
-        <div class="carte reveal"><span class="num">03</span><h3 class="sous-titre">Confirmation</h3><p>Vous recevez votre emplacement, les tarifs et les horaires d'installation.</p></div>
-        <div class="carte reveal"><span class="num">04</span><h3 class="sous-titre">Jour J</h3><p>L'équipe vous accueille, vous installe et reste disponible toute la journée.</p></div>
+        <div class="carte reveal"><span class="num">01</span><h3 class="sous-titre">Le stand</h3><p>Vous choisissez jusqu'à trois emplacements sur le plan, par ordre de préférence.</p></div>
+        <div class="carte reveal"><span class="num">02</span><h3 class="sous-titre">Le formulaire</h3><p>Vous le remplissez et le signez en ligne. Le document officiel se prépare tout seul.</p></div>
+        <div class="carte reveal"><span class="num">03</span><h3 class="sous-titre">L'envoi</h3><p>Vous l'envoyez par e-mail à l'organisateur, avec vos justificatifs si besoin.</p></div>
+        <div class="carte reveal"><span class="num">04</span><h3 class="sous-titre">La confirmation</h3><p>L'organisateur confirme votre stand par écrit. Le paiement se fait par virement sous 5 jours ouvrables.</p></div>
       </div>
     </div>
   </section>
@@ -71,32 +71,169 @@
     </div>
   </section>
 
-  <section id="candidature">
-    <div class="wrap duo" style="align-items:start">
-      <div class="entete reveal" style="margin:0;position:sticky;top:6rem">
-        <span class="eyebrow">Candidature</span>
-        <h2 class="titre">Parlez-nous de votre stand.</h2>
-        <p class="chapo">Une seule candidature suffit : nous vous recontactons pour chaque événement de la saison qui correspond à votre activité.</p>
-        <p class="note">Les tarifs et dimensions des emplacements sont communiqués événement par événement.</p>
+  <section id="stands">
+    <div class="wrap">
+      <div class="entete reveal">
+        <span class="eyebrow">Lux TCG Convention · 12 et 13 juin 2027</span>
+        <h2 class="titre">Les stands et leurs tarifs.</h2>
+        <p class="chapo">Salle Europe, Alvisse Parc Hotel, Luxembourg. 48 stands de une à quatre tables, pour les deux jours.</p>
       </div>
-      <form class="form carte reveal" data-mailto="Candidature exposant LuxVault">
-        <div class="champ"><label for="nom">Nom et prénom</label><input id="nom" name="Nom" autocomplete="name" required></div>
-        <div class="champ"><label for="enseigne">Enseigne / marque</label><input id="enseigne" name="Enseigne" autocomplete="organization" required></div>
-        <div class="champ"><label for="email">E-mail</label><input id="email" name="E-mail" type="email" autocomplete="email" required></div>
-        <div class="champ"><label for="tel">Téléphone</label><input id="tel" name="Téléphone" type="tel" autocomplete="tel"></div>
-        <div class="champ"><label for="type">Type de stand</label>
-          <select id="type" name="Type de stand"><option>Boutique / vendeur</option><option>Artiste / créateur</option><option>Association / club</option><option>Média / créateur de contenu</option><option>Autre</option></select>
+      <div class="tarifs reveal">
+        <div><b>1 table</b><span>3,75 m² · 1,5 × 2,5 m</span><strong>230 €</strong></div>
+        <div><b>2 tables</b><span>7,5 m² · 3 × 2,5 m</span><strong>400 €</strong></div>
+        <div><b>3 tables</b><span>11,25 m² · 4,5 × 2,5 m</span><strong>540 €</strong></div>
+        <div><b>4 tables</b><span>15 m² · 6 × 2,5 m</span><strong>640 €</strong></div>
+      </div>
+      <p class="note reveal" style="margin-top:1rem;max-width:48em">Prix hors TVA pour les deux jours : la TVA luxembourgeoise de 17 % s'ajoute. Une table mesure 1,4 × 0,8 m. Les stands marqués d'une étoile ont un côté ouvert en plus : vous pouvez y ajouter une table en L, fournie par vos soins, pour 30 € hors TVA.</p>
+
+      <div class="plan-bloc reveal">
+        <div class="plan-tete">
+          <h3 class="sous-titre">Le plan de la salle</h3>
+          <span class="note" data-plan-etat role="status"></span>
         </div>
-        <div class="champ"><label for="evt">Événement visé</label>
-          <select id="evt" name="Événement"><option>Lux TCG Convention — 12 et 13 juin 2027</option><option>Toute la saison</option></select>
-        </div>
-        <div class="champ plein"><label for="univers">Univers proposés</label><input id="univers" name="Univers" placeholder="Pokémon, One Piece, Yu-Gi-Oh!…"></div>
-        <div class="champ plein"><label for="msg">Votre activité en quelques lignes</label><textarea id="msg" name="Présentation" required></textarea></div>
-        <div class="plein actions" style="justify-content:space-between;align-items:center">
-          <span class="note">Réponse sous quelques jours.</span>
-          <button class="btn btn-or" type="submit">Envoyer ma candidature</button>
+        <div class="plan-defile"><div class="plan" data-plan></div></div>
+        <ul class="legende">
+          <li><i class="l-libre"></i><span>Libre</span></li>
+          <li><i class="l-pris"></i><span>Réservé</span></li>
+          <li><i class="l-choisi"></i><span>Votre choix</span></li>
+          <li><i class="l-etoile">★</i><span>Côté ouvert en plus</span></li>
+        </ul>
+        <p class="note">Touchez un stand libre pour le choisir, jusqu'à trois, dans l'ordre de vos préférences. Les trois doivent avoir le même nombre de tables.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="candidature" style="padding-top:0">
+    <div class="wrap">
+      <div class="entete reveal">
+        <span class="eyebrow">Inscription exposant</span>
+        <h2 class="titre">Remplissez, signez, envoyez.</h2>
+        <p class="chapo">Ce formulaire prépare le document officiel d'inscription avec vos réponses et votre signature. Rien n'est enregistré sur le site : c'est vous qui l'envoyez à l'organisateur.</p>
+      </div>
+      <form class="inscription carte reveal" id="inscription" novalidate>
+
+        <fieldset><legend>Votre stand</legend>
+          <div class="form">
+            <div class="champ"><label for="choix1">1<sup>er</sup> choix</label><select id="choix1" required></select></div>
+            <div class="champ"><label for="choix2">2<sup>e</sup> choix</label><select id="choix2"></select></div>
+            <div class="champ"><label for="choix3">3<sup>e</sup> choix</label><select id="choix3"></select></div>
+            <label class="case plein" data-ligne-option hidden><input type="checkbox" id="option-table"><span>Ajouter une table en L si mon stand a une étoile (30 € hors TVA)</span></label>
+          </div>
+          <p class="note">Les choix ne sont pas garantis : l'organisateur peut attribuer un stand du même nombre de tables à un autre emplacement.</p>
+        </fieldset>
+
+        <fieldset><legend>Exposant</legend>
+          <div class="form">
+            <div class="champ"><label for="nom">Nom et prénom</label><input id="nom" autocomplete="name" required></div>
+            <div class="champ"><label for="marque">Enseigne ou boutique</label><input id="marque" autocomplete="organization"></div>
+            <div class="champ"><label for="telephone">Téléphone</label><input id="telephone" type="tel" autocomplete="tel" required></div>
+            <div class="champ"><label for="email">E-mail</label><input id="email" type="email" autocomplete="email" required></div>
+            <div class="champ plein"><label for="site">Site web ou réseaux sociaux</label><input id="site" autocomplete="url"></div>
+          </div>
+        </fieldset>
+
+        <fieldset><legend>Facturation</legend>
+          <div class="cases" role="radiogroup" aria-label="Statut">
+            <label class="case"><input type="radio" name="statut" value="tva" required><span>Société avec n° de TVA</span></label>
+            <label class="case"><input type="radio" name="statut" value="sanstva"><span>Société ou indépendant sans n° de TVA</span></label>
+            <label class="case"><input type="radio" name="statut" value="particulier"><span>Particulier</span></label>
+            <label class="case"><input type="radio" name="statut" value="association"><span>Association</span></label>
+          </div>
+          <div class="form">
+            <div class="champ plein"><label for="facture">Nom ou raison sociale à faire figurer sur la facture</label><input id="facture" required></div>
+            <div class="champ plein"><label for="adresse">Adresse (rue et numéro)</label><input id="adresse" autocomplete="street-address" required></div>
+            <div class="champ"><label for="code-postal">Code postal</label><input id="code-postal" autocomplete="postal-code" required></div>
+            <div class="champ"><label for="ville">Ville</label><input id="ville" autocomplete="address-level2" required></div>
+            <div class="champ"><label for="pays">Pays</label>
+              <select id="pays" required><option value="">Choisir</option><option value="LU">Luxembourg</option><option value="FR">France</option><option value="BE">Belgique</option><option value="DE">Allemagne</option><option value="NL">Pays-Bas</option><option value="CH">Suisse</option><option value="autre">Autre pays</option></select>
+            </div>
+            <div class="champ" data-pays-autre hidden><label for="pays-autre">Nom du pays</label><input id="pays-autre"></div>
+            <div class="champ"><label for="tva">N° de TVA</label><input id="tva" placeholder="LU12345678"></div>
+            <label class="case plein"><input type="checkbox" id="justificatif"><span>Je joindrai à mon e-mail un extrait de registre de commerce ou une attestation de TVA</span></label>
+          </div>
+          <p class="note">Entreprises établies hors du Luxembourg : avec un n° de TVA valide et ce justificatif, le prix est facturé hors TVA. Sans eux, la TVA luxembourgeoise de 17 % s'ajoute.</p>
+        </fieldset>
+
+        <fieldset><legend>Activité</legend>
+          <p class="sous-legende">Jeux proposés</p>
+          <div class="cases">
+            <label class="case"><input type="checkbox" name="jeux" value="pokemon"><span>Pokémon</span></label>
+            <label class="case"><input type="checkbox" name="jeux" value="onepiece"><span>One Piece</span></label>
+            <label class="case"><input type="checkbox" name="jeux" value="yugioh"><span>Yu-Gi-Oh!</span></label>
+            <label class="case"><input type="checkbox" name="jeux" value="magic"><span>Magic</span></label>
+            <label class="case"><input type="checkbox" name="jeux" value="lorcana"><span>Lorcana</span></label>
+            <label class="case"><input type="checkbox" name="jeux" value="autre"><span>Autre</span></label>
+          </div>
+          <p class="sous-legende">Produits</p>
+          <div class="cases">
+            <label class="case"><input type="checkbox" name="produits" value="unite"><span>Cartes à l'unité</span></label>
+            <label class="case"><input type="checkbox" name="produits" value="scelle"><span>Produits scellés</span></label>
+            <label class="case"><input type="checkbox" name="produits" value="accessoires"><span>Accessoires</span></label>
+            <label class="case"><input type="checkbox" name="produits" value="autre"><span>Autre</span></label>
+          </div>
+          <div class="form">
+            <div class="champ"><label for="jeux-autre">Autres jeux, si vous en proposez</label><input id="jeux-autre"></div>
+            <div class="champ"><label for="details">Ce que vous vendez ou présentez</label><input id="details" maxlength="110"></div>
+          </div>
+        </fieldset>
+
+        <fieldset><legend>Hébergement <small>facultatif</small></legend>
+          <div class="chambres">
+            <div class="chambre"><b>Chambre simple</b>
+              <div class="cases"><label class="case"><input type="radio" name="simple-nuits" value="1"><span>1 nuit · 128 €</span></label><label class="case"><input type="radio" name="simple-nuits" value="2"><span>2 nuits · 256 €</span></label></div>
+              <div class="champ"><label for="simple-nombre">Nombre de chambres</label><input id="simple-nombre" type="number" min="0" max="9" inputmode="numeric"></div>
+            </div>
+            <div class="chambre"><b>Chambre double</b>
+              <div class="cases"><label class="case"><input type="radio" name="double-nuits" value="1"><span>1 nuit · 150 €</span></label><label class="case"><input type="radio" name="double-nuits" value="2"><span>2 nuits · 300 €</span></label></div>
+              <div class="champ"><label for="double-nombre">Nombre de chambres</label><input id="double-nombre" type="number" min="0" max="9" inputmode="numeric"></div>
+            </div>
+          </div>
+          <p class="note">Prix par chambre, petit-déjeuner compris. Le paiement des chambres se fait sur place, à l'hôtel.</p>
+        </fieldset>
+
+        <fieldset><legend>Besoins particuliers</legend>
+          <div class="champ"><label for="besoins">Électricité, accès, voisinage souhaité…</label><textarea id="besoins" maxlength="260"></textarea></div>
+        </fieldset>
+
+        <fieldset><legend>Votre prix</legend>
+          <div class="recap" data-recap aria-live="polite"></div>
+        </fieldset>
+
+        <fieldset><legend>Acceptation et signature</legend>
+          <label class="case plein"><input type="checkbox" id="accord" required><span>J'ai lu et j'accepte les conditions générales de participation et le plan de la salle. Ma réservation devient définitive après confirmation écrite de l'organisateur et paiement intégral sous 5 jours ouvrables.</span></label>
+          <p class="note"><a class="lien" href="assets/docs/exhibitor-registration-form-EN.pdf" target="_blank" rel="noopener">Lire les conditions générales (page 3 du formulaire, en anglais)</a></p>
+          <div class="form">
+            <div class="champ"><label for="signataire">Nom du signataire</label><input id="signataire" autocomplete="name" required></div>
+            <div class="champ"><label for="lieu">Fait à</label><input id="lieu" required></div>
+            <div class="champ plein"><label for="mention">Écrivez la mention « Lu et approuvé »</label><input id="mention" required placeholder="Lu et approuvé"></div>
+          </div>
+          <div class="signature">
+            <div class="plan-tete"><label for="signature">Votre signature</label><button type="button" class="lien-discret" data-effacer>Effacer</button></div>
+            <canvas id="signature" aria-label="Zone de signature : signez avec le doigt ou la souris"></canvas>
+          </div>
+        </fieldset>
+
+        <p class="alerte" data-alerte role="alert" hidden></p>
+        <div class="actions" style="justify-content:space-between;align-items:center">
+          <span class="note">Le document se prépare dans votre navigateur.</span>
+          <button class="btn btn-or" type="submit" data-fabriquer>Préparer mon formulaire signé</button>
         </div>
       </form>
+
+      <div class="pret carte" data-pret hidden tabindex="-1">
+        <span class="eyebrow">Dernière étape</span>
+        <h3 class="sous-titre">Votre formulaire est prêt. Il reste à l'envoyer.</h3>
+        <p>Votre demande n'existe qu'une fois l'e-mail parti. Enregistrez le document, puis envoyez-le à <strong class="adresse">Pokebubul1@gmail.com</strong>.</p>
+        <p data-rappel-piece hidden>Pensez à joindre aussi votre extrait de registre ou votre attestation de TVA.</p>
+        <div class="actions" style="justify-content:flex-start">
+          <a class="btn btn-or" data-telecharger href="#">Enregistrer le PDF</a>
+          <button class="btn btn-ligne" type="button" data-partager hidden>Envoyer depuis mon téléphone</button>
+          <a class="btn btn-ligne" data-courriel href="#">Ouvrir mon e-mail</a>
+        </div>
+        <p class="note">Le bouton « Ouvrir mon e-mail » prépare le message, mais c'est à vous d'y joindre le PDF enregistré.</p>
+      </div>
+
+      <p class="note reveal" style="margin-top:1.5rem">Vous préférez le papier ? <a class="lien" href="assets/docs/exhibitor-registration-form-EN.pdf" target="_blank" rel="noopener">Télécharger le formulaire à imprimer</a></p>
     </div>
   </section>
 
@@ -130,7 +267,9 @@
   </div>
 </footer>
 
-<script src="assets/js/i18n.js?v=10" defer></script>
-<script src="assets/js/main.js?v=5" defer></script>
+<script src="assets/js/i18n.js?v=11" defer></script>
+<script src="assets/js/main.js?v=6" defer></script>
+<script src="assets/js/stands.js?v=1" defer></script>
+<script src="assets/js/inscription.js?v=1" defer></script>
 </body>
 </html>

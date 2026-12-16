@@ -1,6 +1,6 @@
 // LuxVault — interactions
-// À RENSEIGNER : adresse de contact officielle (utilisée par les formulaires).
-const CONTACT_EMAIL = "contact@luxvault.lu";
+// Adresse de contact de l'organisateur (utilisée par les formulaires).
+const CONTACT_EMAIL = "Pokebubul1@gmail.com";
 // Prochain événement (heure d'ouverture à confirmer).
 const PROCHAIN = new Date("2027-06-12T09:00:00+02:00");
 
