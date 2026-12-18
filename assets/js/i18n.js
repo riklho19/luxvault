@@ -131,6 +131,8 @@ const T = {
 
   // ----- Partenaires
   [`Ils accompagnent LuxVault.`]: [`They stand with LuxVault.`, `Sie begleiten LuxVault.`],
+  [`Association luxembourgeoise qui accompagne les femmes ayant vécu un traumatisme lié à la maternité. LuxVault la soutient depuis le premier jour.`]: [`A Luxembourg non-profit that helps women who have experienced trauma related to motherhood. LuxVault has supported it since day one.`, `Eine luxemburgische Vereinigung, die Frauen nach traumatischen Erfahrungen rund um die Mutterschaft begleitet. LuxVault unterstützt sie vom ersten Tag an.`],
+  [`La nouvelle plateforme de vente et d'échange de cartes TCG, née au Luxembourg.`]: [`The new platform for buying, selling and trading TCG cards, born in Luxembourg.`, `Die neue Plattform für Verkauf und Tausch von TCG-Karten, entstanden in Luxemburg.`],
   [`des bénéfices de la première convention reversés à Minute Papillon.`]: [`of the first convention's proceeds donated to Minute Papillon.`, `des Erlöses der ersten Convention an Minute Papillon gespendet.`],
 
   // ----- Presse

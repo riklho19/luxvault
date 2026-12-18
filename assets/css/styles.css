@@ -515,3 +515,20 @@ footer { border-top: 1px solid var(--filet); padding: 3rem 0 2.5rem; font-size: 
 @media (max-width: 760px) { .logos { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 460px) { .logos { grid-template-columns: 1fr; } .logos li { aspect-ratio: 2 / 1; } }
 .encart-logo { width: min(100%, 11rem); height: auto; margin-bottom: 0.25rem; }
+
+/* ---------- Partenaires : logo, nom et présentation ---------- */
+.logos { gap: 1.5rem 1rem; align-items: start; }
+.logos li { aspect-ratio: auto; background: none; border: 0; border-radius: 0; padding: 0; overflow: visible; display: grid; gap: 0.6rem; place-items: stretch; align-content: start; }
+.logos .vignette { aspect-ratio: 3 / 2; display: grid; place-items: center; padding: clamp(1rem, 3vw, 1.75rem); border-radius: var(--rayon-s); border: 1px solid var(--filet); overflow: hidden; margin-bottom: 0.4rem; }
+.logos .vignette.clair { background: #fff; border-color: #fff; }
+.logos .vignette.sombre { background: #120a16; padding: 0.6rem; }
+.logos .vignette.nuit { background: #1a1233; border-color: rgba(255, 255, 255, 0.12); }
+.logos .vignette img { max-width: 100%; max-height: 100%; width: auto; height: auto; }
+.logos .vignette.clair img { max-height: 8.5rem; }
+.logos .vignette.sombre img { max-height: 11rem; border-radius: 50%; }
+.logos .vignette.nuit img { max-width: min(100%, 15rem); }
+.logos h3 { font-size: 1.0625rem; font-weight: 600; letter-spacing: -0.015em; }
+.logos p { font-size: 0.9375rem; color: var(--texte-2); }
+@media (max-width: 460px) { .logos li { aspect-ratio: auto; } .logos .vignette { aspect-ratio: 2 / 1; } }
+.logos a.vignette { transition: border-color 300ms ease, transform 500ms var(--ease); }
+.logos a.vignette:hover { border-color: var(--filet-or); transform: translateY(-3px); }
