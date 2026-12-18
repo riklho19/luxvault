@@ -501,3 +501,17 @@ footer { border-top: 1px solid var(--filet); padding: 3rem 0 2.5rem; font-size: 
 @media (prefers-reduced-motion: reduce) { .plan .stand .fond { transition: none; } }
 
 [hidden] { display: none !important; }
+
+/* ---------- Partenaires : trois logos ---------- */
+.logos { grid-template-columns: repeat(3, 1fr); max-width: 58rem; }
+.logos li { place-items: center; padding: clamp(1rem, 3vw, 1.75rem); overflow: hidden; }
+.logos li img { max-height: 100%; max-width: 100%; width: auto; height: auto; }
+.logos .clair { background: #fff; border-color: #fff; }
+.logos .clair img { max-height: 8.5rem; }
+.logos .sombre { background: #120a16; padding: 0.6rem; }
+.logos .sombre img { max-height: 11rem; border-radius: 50%; }
+.logos .nuit { background: #1a1233; border-color: rgba(255, 255, 255, 0.12); }
+.logos .nuit img { max-width: min(100%, 15rem); }
+@media (max-width: 760px) { .logos { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 460px) { .logos { grid-template-columns: 1fr; } .logos li { aspect-ratio: 2 / 1; } }
+.encart-logo { width: min(100%, 11rem); height: auto; margin-bottom: 0.25rem; }

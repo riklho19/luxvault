@@ -131,8 +131,6 @@ const T = {
 
   // ----- Partenaires
   [`Ils accompagnent LuxVault.`]: [`They stand with LuxVault.`, `Sie begleiten LuxVault.`],
-  [`Les partenaires de la Lux TCG Convention seront annoncés ici.`]: [`The partners of the Lux TCG Convention will be announced here.`, `Die Partner der Lux TCG Convention werden hier bekannt gegeben.`],
-  [`Votre logo ici`]: [`Your logo here`, `Ihr Logo hier`],
   [`des bénéfices de la première convention reversés à Minute Papillon.`]: [`of the first convention's proceeds donated to Minute Papillon.`, `des Erlöses der ersten Convention an Minute Papillon gespendet.`],
 
   // ----- Presse
