@@ -1,0 +1,45 @@
+# Envoie le site sur l'hébergement à chaque modification de la branche principale.
+# Le mot de passe FTP n'est pas dans ce fichier : il est enregistré dans les secrets du dépôt (FTP_PASSWORD).
+name: Mise en ligne
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: mise-en-ligne
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  envoi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Envoi des fichiers vers l'hébergement
+        env:
+          LFTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+          FTP_UTILISATEUR: 144dn1_beyondholo
+          FTP_SERVEUR: 144dn1.ftp.infomaniak.com
+          FTP_DOSSIER: /sites/luxtcgconvention.com
+        run: |
+          if [ -z "$LFTP_PASSWORD" ]; then
+            echo "::notice::Mot de passe FTP absent des secrets du dépôt : aucun envoi."
+            exit 0
+          fi
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq lftp
+          lftp --env-password -u "$FTP_UTILISATEUR" "$FTP_SERVEUR" -e "
+            set cmd:fail-exit true;
+            set ftp:ssl-force true;
+            set ftp:ssl-protect-data true;
+            set net:max-retries 2;
+            set net:timeout 30;
+            cd $FTP_DOSSIER || cd /;
+            mirror --reverse --parallel=4 --verbose=1 --exclude-glob .git/ --exclude-glob .github/ --exclude .gitignore ./ ./;
+            bye"
