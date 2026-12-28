@@ -5,7 +5,7 @@
 const T = {
   // ----- Métadonnées
   [`LuxVault — Conventions, bourses d'échange et tournois TCG au Luxembourg`]: [`LuxVault — TCG conventions, trade days and tournaments in Luxembourg`, `LuxVault — TCG-Conventions, Tauschbörsen und Turniere in Luxemburg`],
-  [`LuxVault organise toute l'année des conventions, bourses d'échange et tournois de cartes à collectionner au Luxembourg. Prochain rendez-vous : Lux TCG Convention, les 12 et 13 juin 2027.`]: [`LuxVault runs trading card conventions, trade days and tournaments in Luxembourg all year round. Next event: Lux TCG Convention, 12 and 13 June 2027.`, `LuxVault organisiert das ganze Jahr über Sammelkarten-Conventions, Tauschbörsen und Turniere in Luxemburg. Nächster Termin: Lux TCG Convention, 12. und 13. Juni 2027.`],
+  [`LuxVault organise toute l'année des conventions, bourses d'échange et tournois de cartes à collectionner au Luxembourg. Prochains rendez-vous : Live Opening le 17 janvier 2027, puis Lux TCG Convention les 12 et 13 juin 2027.`]: [`LuxVault runs trading card conventions, trade days and tournaments in Luxembourg all year round. Next events: Live Opening on 17 January 2027, then Lux TCG Convention on 12 and 13 June 2027.`, `LuxVault organisiert das ganze Jahr über Sammelkarten-Conventions, Tauschbörsen und Turniere in Luxemburg. Nächste Termine: Live Opening am 17. Januar 2027, dann Lux TCG Convention am 12. und 13. Juni 2027.`],
   [`Le rendez-vous des collectionneurs au Luxembourg.`]: [`Where Luxembourg's collectors meet.`, `Der Treffpunkt für Sammler in Luxemburg.`],
   [`Exposants & partenaires — LuxVault`]: [`Exhibitors & partners — LuxVault`, `Aussteller & Partner — LuxVault`],
   [`Réservez un stand ou devenez partenaire des conventions et bourses d'échange LuxVault au Luxembourg.`]: [`Book a stand or become a partner of LuxVault conventions and trade days in Luxembourg.`, `Buchen Sie einen Stand oder werden Sie Partner der LuxVault-Conventions und Tauschbörsen in Luxemburg.`],
@@ -17,18 +17,26 @@ const T = {
   [`Engagement`]: [`Our cause`, `Engagement`],
   [`Presse`]: [`Press`, `Presse`],
   [`Infos pratiques`]: [`Visitor info`, `Besucherinfos`],
-  [`12–13 juin`]: [`12–13 June`, `12.–13. Juni`],
+  [`17 janvier`]: [`17 January`, `17. Januar`],
   [`Menu`]: [`Menu`, `Menü`],
   [`Langue`]: [`Language`, `Sprache`],
 
   // ----- Accueil : hero
-  [`<i></i>Prochain rendez-vous · 12 et 13 juin 2027`]: [`<i></i>Next event · 12 and 13 June 2027`, `<i></i>Nächster Termin · 12. und 13. Juni 2027`],
+  [`<i></i>Prochain rendez-vous · dimanche 17 janvier 2027`]: [`<i></i>Next event · Sunday 17 January 2027`, `<i></i>Nächster Termin · Sonntag, 17. Januar 2027`],
   [`Le <span class="nb">rendez-vous</span> des <span class="or">collectionneurs</span> au Luxembourg.`]: [`Where Luxembourg's <span class="or">collectors</span> meet.`, `Der Treffpunkt für <span class="or">Sammler</span> in Luxemburg.`],
   [`Conventions, bourses d'échange et tournois de cartes à collectionner. Toute l'année, au cœur de la Grande Région.`]: [`Conventions, trade days and trading card tournaments. All year round, in the heart of the Greater Region.`, `Conventions, Tauschbörsen und Sammelkarten-Turniere. Das ganze Jahr über, mitten in der Großregion.`],
   [`Voir le prochain événement`]: [`See the next event`, `Zum nächsten Event`],
   [`Devenir exposant`]: [`Become an exhibitor`, `Aussteller werden`],
 
   // ----- Prochain événement
+  [`Janvier 2027`]: [`January 2027`, `Januar 2027`],
+  [`Un rendez-vous en petit comité : 12 personnes maximum. Le lieu, les horaires et les inscriptions seront annoncés ici.`]: [`A small-group event: 12 people maximum. The venue, times and registration will be announced here.`, `Ein Termin in kleiner Runde: maximal 12 Personen. Ort, Zeiten und Anmeldung werden hier bekannt gegeben.`],
+  [`Places`]: [`Places`, `Plätze`],
+  [`12 personnes maximum`]: [`12 people maximum`, `Maximal 12 Personen`],
+  [`Voir toute la saison`]: [`See the whole season`, `Die ganze Saison ansehen`],
+  [`17 janv. 2027<small>Dimanche</small>`]: [`17 Jan 2027<small>Sunday</small>`, `17. Jan. 2027<small>Sonntag</small>`],
+  [`12 personnes maximum · lieu à confirmer`]: [`12 people maximum · venue to be confirmed`, `Maximal 12 Personen · Ort noch offen`],
+  [`Stands en réservation`]: [`Stands open for booking`, `Stände buchbar`],
   [`Juin 2027`]: [`June 2027`, `Juni 2027`],
   [`Samedi et dimanche`]: [`Saturday and Sunday`, `Samstag und Sonntag`],
   [`Dimanche`]: [`Sunday`, `Sonntag`],
