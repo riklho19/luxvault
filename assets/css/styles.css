@@ -532,3 +532,8 @@ footer { border-top: 1px solid var(--filet); padding: 3rem 0 2.5rem; font-size: 
 @media (max-width: 460px) { .logos li { aspect-ratio: auto; } .logos .vignette { aspect-ratio: 2 / 1; } }
 .logos a.vignette { transition: border-color 300ms ease, transform 500ms var(--ease); }
 .logos a.vignette:hover { border-color: var(--filet-or); transform: translateY(-3px); }
+
+/* ---------- Adresse e-mail cliquable ---------- */
+.courriel { color: var(--or-clair); text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
+.courriel:hover { color: #fff; }
+.billet-corps .note { max-width: none; font-size: 0.8125rem; color: var(--texte-3); }
