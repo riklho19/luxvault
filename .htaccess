@@ -2,6 +2,6 @@
 RewriteEngine On
 RewriteCond %{HTTP_HOST} ^(www\.)?luxtcgconvention\.com$ [NC]
 RewriteCond %{HTTPS} !=on
-RewriteRule ^ https://luxtcgconvention.com%{REQUEST_URI} [L,R=302]
+RewriteRule ^ https://luxtcgconvention.com%{REQUEST_URI} [L,R=301]
 RewriteCond %{HTTP_HOST} ^www\.luxtcgconvention\.com$ [NC]
-RewriteRule ^ https://luxtcgconvention.com%{REQUEST_URI} [L,R=302]
+RewriteRule ^ https://luxtcgconvention.com%{REQUEST_URI} [L,R=301]
