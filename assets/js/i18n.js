@@ -87,7 +87,7 @@ const T = {
 
   // ----- Univers
   [`Les univers`]: [`The games`, `Die Spiele`],
-  [`Tous les TCG ont leur place.`]: [`Every TCG is welcome.`, `Jedes TCG hat seinen Platz.`],
+  [`Multi TCG.`]: [`Multi TCG.`, `Multi-TCG.`],
   [`et bien d'autres`]: [`and many more`, `und viele mehr`],
   [`LuxVault est un organisateur indépendant. Les noms de jeux cités appartiennent à leurs éditeurs respectifs ; LuxVault n'est ni affilié ni sponsorisé par ces sociétés.`]: [`LuxVault is an independent organiser. The game names mentioned belong to their respective publishers; LuxVault is neither affiliated with nor sponsored by these companies.`, `LuxVault ist ein unabhängiger Veranstalter. Die genannten Spielenamen gehören ihren jeweiligen Herausgebern; LuxVault ist weder mit diesen Unternehmen verbunden noch von ihnen gesponsert.`],
 
