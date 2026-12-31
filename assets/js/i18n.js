@@ -31,6 +31,9 @@ const T = {
   // ----- Prochain événement
   [`Réserver par e-mail`]: [`Book by email`, `Per E-Mail reservieren`],
   [`Pour réserver ou poser une question : <a class="courriel" href="mailto:Pokebubul1@gmail.com?subject=Live%20Opening%20du%2017%20janvier%202027">Pokebubul1@gmail.com</a>`]: [`To book or ask a question: <a class="courriel" href="mailto:Pokebubul1@gmail.com?subject=Live%20Opening%20du%2017%20janvier%202027">Pokebubul1@gmail.com</a>`, `Zum Reservieren oder bei Fragen: <a class="courriel" href="mailto:Pokebubul1@gmail.com?subject=Live%20Opening%20du%2017%20janvier%202027">Pokebubul1@gmail.com</a>`],
+  [`Votre messagerie ne s'ouvre pas ? Écrivez à`]: [`Your email app did not open? Write to`, `Ihr E-Mail-Programm öffnet sich nicht? Schreiben Sie an`],
+  [`ou`]: [`or`, `oder`],
+  [`ouvrez le message dans Gmail`]: [`open the message in Gmail`, `öffnen Sie die Nachricht in Gmail`],
   [`Janvier 2027`]: [`January 2027`, `Januar 2027`],
   [`Un rendez-vous en petit comité : 12 personnes maximum. Le lieu, les horaires et les inscriptions seront annoncés ici.`]: [`A small-group event: 12 people maximum. The venue, times and registration will be announced here.`, `Ein Termin in kleiner Runde: maximal 12 Personen. Ort, Zeiten und Anmeldung werden hier bekannt gegeben.`],
   [`Places`]: [`Places`, `Plätze`],

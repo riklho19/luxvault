@@ -537,3 +537,5 @@ footer { border-top: 1px solid var(--filet); padding: 3rem 0 2.5rem; font-size: 
 .courriel { color: var(--or-clair); text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
 .courriel:hover { color: #fff; }
 .billet-corps .note { max-width: none; font-size: 0.8125rem; color: var(--texte-3); }
+.secours { margin-top: 0.25rem; max-width: 34em; color: var(--texte-2); }
+.bandeau .secours { margin-inline: auto; margin-top: 1rem; }

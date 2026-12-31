@@ -61,14 +61,19 @@ if (compte) {
   setInterval(maj, 30000);
 }
 
-// Formulaires : ouvrent un e-mail pré-rempli tant qu'aucun back-office n'est branché
+// Formulaires : ouvrent un e-mail pré-rempli. Si aucune messagerie ne s'ouvre, l'adresse et un lien Gmail s'affichent.
+const dire = (t) => (window.luxvaultTr ? window.luxvaultTr(t) : t);
 document.querySelectorAll("form[data-mailto]").forEach((form) => {
   form.addEventListener("submit", (e) => {
     e.preventDefault();
     const donnees = new FormData(form);
     const corps = [...donnees.entries()].map(([k, v]) => `${k} : ${v}`).join("\n");
     const sujet = form.dataset.mailto;
-    window.location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(sujet)}&body=${encodeURIComponent(corps)}`;
+    const suite = `subject=${encodeURIComponent(sujet)}&body=${encodeURIComponent(corps)}`;
+    let aide = form.querySelector(".secours");
+    if (!aide) { aide = document.createElement("p"); aide.className = "note secours plein"; aide.setAttribute("role", "status"); form.appendChild(aide); }
+    aide.innerHTML = `${dire("Votre messagerie ne s'ouvre pas ? Écrivez à")} <a class="courriel" href="mailto:${CONTACT_EMAIL}?${suite}">${CONTACT_EMAIL}</a> ${dire("ou")} <a class="courriel" target="_blank" rel="noopener" href="https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(CONTACT_EMAIL)}&su=${encodeURIComponent(sujet)}&body=${encodeURIComponent(corps)}">${dire("ouvrez le message dans Gmail")}</a>.`;
+    window.location.href = `mailto:${CONTACT_EMAIL}?${suite}`;
   });
 });
 
